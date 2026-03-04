@@ -1,0 +1,99 @@
+/* Background */
+body {
+    margin: 0;
+    font-family: Arial;
+    background: url("static/blog/images/snow.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(0,0,0,0.7);
+    padding: 15px;
+    text-align: right;
+}
+
+/* Normal links */
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+/* Hover same for all */
+.navbar a:hover {
+    color: cyan;
+}
+.logout-form {
+    display: inline;
+    margin-left: 20px;
+}
+
+.logout-link {
+    background: none;
+    border: none;
+    color: white;
+    font-size: inherit;
+    cursor: pointer;
+    padding: 0;
+}
+
+.logout-link:hover {
+    color: cyan;
+}
+
+/* Center content */
+.main {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Glass box */
+.box {
+    width: 400px;
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+/* Form group */
+.form-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+/* Inputs */
+.box input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    width: 100%;
+    padding: 10px;
+    background: #0f2027;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #203a43;
+}
+
+.bottom-text {
+    margin-top: 15px;
+}

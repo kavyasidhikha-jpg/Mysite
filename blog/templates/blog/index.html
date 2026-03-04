@@ -1,0 +1,11 @@
+{% extends "blog/main_base.html" %}
+
+{% block content %}
+<div class="box">
+    <h2>Welcome</h2>
+    <p>Please login or register to continue.</p>
+
+    <a href="{% url 'login' %}" class="btn">Login</a>
+    <a href="{% url 'register' %}" class="btn">Register</a>
+</div>
+{% endblock %}

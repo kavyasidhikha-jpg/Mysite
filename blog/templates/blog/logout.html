@@ -1,0 +1,9 @@
+{% extends "blog/main_base.html" %}
+
+{% block content %}
+<div class="box">
+    <h2>Thank You</h2>
+    <p>You have been logged out.</p>
+    <a href="{% url 'login' %}" class="btn">Login Again</a>
+</div>
+{% endblock %}

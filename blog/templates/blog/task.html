@@ -1,0 +1,59 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task</title>
+<link rel="stylesheet" href="{% static 'blog/task.css' %}">
+</head>
+<body>
+
+<header>
+    <h1>THIS IS HEADER</h1>
+</header>
+
+<main>
+    <section class="box">
+        <h2>LIST</h2>
+        <ul>
+            {% for item in my_list %}
+                <li>{{ item }}</li>
+            {% endfor %}
+        </ul>
+    </section>
+
+    <section class="box">
+        <h2>TUPLE</h2>
+        <ul>
+            {% for item in my_tuple %}
+                <li>{{ item }}</li>
+            {% endfor %}
+        </ul>
+    </section>
+
+    <section class="box">
+        <h2>SET</h2>
+        <ul>
+            {% for item in my_set %}
+                <li>{{ item }}</li>
+            {% endfor %}
+        </ul>
+    </section>
+
+    <section class="box">
+        <h2>DICTIONARY</h2>
+        <ul>
+            {% for key, value in my_dict.items %}
+                <li><strong>{{ key }}</strong> : {{ value }}</li>
+            {% endfor %}
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <p>THIS IS FOOTER</p>
+</footer>
+
+</body>
+</html>

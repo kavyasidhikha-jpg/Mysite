@@ -1,0 +1,27 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Django Auth</title>
+    <link rel="stylesheet" href="{% static 'blog/auth.css' %}">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="{% url 'index' %}">Home</a>
+    <a href="{% url 'login' %}">Login</a>
+    <a href="{% url 'register' %}">Register</a>
+
+    <!-- Logout (POST but looks like link) -->
+    <form method="post" action="{% url 'logout' %}" class="logout-form">
+        {% csrf_token %}
+        <button type="submit" class="logout-link">Logout</button>
+    </form>
+</div>
+
+<div class="main">
+    {% block content %}{% endblock %}
+</div>
+
+</body>
+</html>

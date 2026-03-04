@@ -1,0 +1,82 @@
+/* body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+} */
+/* CENTER THE CONTENT */
+/* .page-container{
+    width: 800px;          /* control width */
+    /* margin: 40px auto;     /* center horizontally */
+    /* background-color: rgb(255, 255, 255);
+} */ 
+/* HEADER */
+/* .top-header{
+    background-color: #9b59b6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+}
+/* TEXT */
+/* .title{
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+.logo{
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: right;
+} */
+/* FORM SECTION */
+/* .form-section{
+    padding: 30px;
+} */
+/* LABEL */
+/* .field-label{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+} */
+/* INPUT BOX */
+/* .field-input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #000;
+    font-size: 16px;
+} */
+/* SECTION TITLE */
+/* .section-title{
+    color: #9b59b6;
+    font-weight: bold;
+    padding: 0 30px;
+    margin-top: 20px;
+} */
+/* TWO COLUMN GRID */
+/* .two-column{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    padding: 20px 30px;
+} */
+
+/* FIELD WRAPPER */
+/* .field-box{
+    display: flex;
+    flex-direction: column;
+} */
+
+/* INPUT  */
+/* .field-input{
+    padding: 10px;
+    border: 1px solid #000;
+    font-size: 16px; */
+/* } */
+/* THREE COLUMN GRID */
+/* .three-column{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 50px;
+    padding: 20px 30px;
+} */
